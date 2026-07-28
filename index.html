@@ -1,0 +1,3011 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title data-key="pageTitle">
+        خيمة الاجتماع
+    </title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Cinzel:wght@600;700&display=swap"
+        rel="stylesheet">
+
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+
+            margin: 0;
+
+            background: #080808;
+
+            color: white;
+
+            font-family: 'Cairo', sans-serif;
+
+            overflow-x: hidden;
+
+        }
+
+
+
+        /* HEADER */
+
+        header {
+
+            position: fixed;
+
+            top: 0;
+
+            width: 100%;
+
+            height: 80px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 15px 50px;
+
+            background: rgba(0, 0, 0, .85);
+
+            backdrop-filter: blur(10px);
+
+            z-index: 1000;
+
+            border-bottom: 1px solid gold;
+
+        }
+
+
+        .logo {
+
+            font-family: 'Cinzel', serif;
+
+            font-size: 30px;
+
+            color: gold;
+
+            text-shadow: 0 0 20px gold;
+
+        }
+
+
+        select {
+
+            padding: 10px 20px;
+
+            border-radius: 30px;
+
+            border: none;
+
+            background: gold;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+        }
+
+
+
+
+
+        /* BUTTONS */
+
+
+        button {
+
+            background: linear-gradient(45deg, #b8860b, gold);
+
+            border: none;
+
+            padding: 12px 25px;
+
+            border-radius: 30px;
+
+            cursor: pointer;
+
+            font-weight: bold;
+
+            transition: .3s;
+
+        }
+
+
+        button:hover {
+
+            transform: scale(1.08);
+
+            box-shadow: 0 0 25px gold;
+
+        }
+
+
+
+
+
+        /* HERO */
+
+
+        .hero {
+
+            height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+
+            padding: 30px;
+
+
+            background:
+
+                linear-gradient(rgba(0, 0, 0, .45),
+                    rgba(0, 0, 0, .9)),
+
+                url("image.png") center/cover no-repeat;
+
+        }
+
+
+
+        .hero h1 {
+
+            font-family: 'Cinzel', serif;
+
+            font-size: 70px;
+
+            color: gold;
+
+            text-shadow: 0 0 30px gold;
+
+        }
+
+
+
+        .hero p {
+
+            font-size: 23px;
+
+            max-width: 900px;
+
+            line-height: 2;
+
+        }
+
+
+
+
+
+
+
+        /* MAP */
+
+
+        .map-section {
+
+            text-align: center;
+
+            padding: 80px 20px;
+
+        }
+
+
+        h2 {
+
+            font-family: 'Cinzel', serif;
+
+            color: gold;
+
+            text-shadow: 0 0 15px gold;
+
+        }
+
+
+
+        .map {
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            gap: 20px;
+
+        }
+
+
+
+        .map button {
+
+            width: 300px;
+
+        }
+
+
+
+
+
+
+
+        /* CARDS */
+
+
+        .container {
+
+            width: 90%;
+
+            max-width: 1200px;
+
+            margin: auto;
+
+        }
+
+
+
+        .timeline {
+
+            padding: 80px 0;
+
+        }
+
+
+
+        .card {
+
+            width: 45%;
+
+            min-height: 500px;
+
+            padding: 40px;
+
+            margin: 80px 0;
+
+            border-radius: 25px;
+
+            background-size: cover;
+
+            background-position: center;
+
+            border: 1px solid gold;
+
+            transition: .5s;
+
+        }
+
+
+
+        .card:nth-child(odd) {
+
+            margin-right: auto;
+
+        }
+
+
+
+        .card:nth-child(even) {
+
+            margin-left: auto;
+
+        }
+
+
+
+        .card:hover {
+
+            transform: translateY(-15px);
+
+            box-shadow: 0 0 40px gold;
+
+        }
+
+
+
+        .card p {
+
+            font-size: 18px;
+
+            line-height: 2;
+
+        }
+
+
+
+
+
+
+
+        /* IMAGES */
+
+
+        .outer {
+
+            background-image:
+
+                linear-gradient(rgba(0, 0, 0, .55),
+                    rgba(0, 0, 0, .8)),
+
+                url("outer.png");
+
+        }
+
+
+
+        .altar {
+
+            background-image:
+
+                linear-gradient(rgba(0, 0, 0, .55),
+                    rgba(0, 0, 0, .8)),
+
+                url("altar.png");
+
+        }
+
+
+
+        .laver {
+
+            background-image:
+
+                linear-gradient(rgba(0, 0, 0, .55),
+                    rgba(0, 0, 0, .8)),
+
+                url("laver.png");
+
+        }
+
+
+
+        .holy {
+
+            background-image:
+
+                linear-gradient(rgba(0, 0, 0, .55),
+                    rgba(0, 0, 0, .8)),
+
+                url("holy.png");
+
+        }
+
+
+
+        .holies {
+
+            background-image:
+
+                linear-gradient(rgba(0, 0, 0, .55),
+                    rgba(0, 0, 0, .8)),
+
+                url("holies.png");
+
+        }
+        /* NEW TABERNACLE ITEMS */
+
+.ark {
+
+    background-image:
+
+        linear-gradient(rgba(0,0,0,.55),
+        rgba(0,0,0,.8)),
+
+        url("ark.jpg");
+
+}
+
+
+.showbread {
+
+    background-image:
+
+        linear-gradient(rgba(0,0,0,.55),
+        rgba(0,0,0,.8)),
+
+        url("showbread.jpg");
+
+}
+
+
+
+.menorah {
+
+    background-image:
+
+        linear-gradient(rgba(0,0,0,.55),
+        rgba(0,0,0,.8)),
+
+        url("menorah.jpg");
+
+}
+
+
+
+.incense {
+
+    background-image:
+
+        linear-gradient(rgba(0,0,0,.55),
+        rgba(0,0,0,.8)),
+
+        url("incense.jpg");
+
+}
+
+
+
+
+
+
+
+        /* INFO BOXES */
+
+
+        .info-container {
+
+            margin-top: 25px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 15px;
+
+        }
+
+
+        .info-box {
+
+            background: rgba(0, 0, 0, .55);
+
+            border: 1px solid gold;
+
+            border-radius: 15px;
+
+            padding: 15px;
+
+        }
+
+
+        .info-box h3 {
+
+            color: gold;
+
+        }
+
+
+
+        .more {
+
+            display: none;
+
+        }
+
+
+        .more.open {
+
+            display: block;
+
+        }
+
+
+
+
+
+
+
+        /* ANIMATION */
+
+
+        .hidden {
+
+            opacity: 0;
+
+            transform: translateY(50px);
+
+        }
+
+
+        .show {
+
+            opacity: 1;
+
+            transform: translateY(0);
+
+            transition: 1s;
+
+        }
+
+
+
+
+
+
+
+        @media(max-width:800px) {
+
+
+            header {
+
+                padding: 15px 20px;
+
+            }
+
+
+            .logo {
+
+                font-size: 22px;
+
+            }
+
+
+            .hero h1 {
+
+                font-size: 40px;
+
+            }
+
+
+            .hero p {
+
+                font-size: 18px;
+
+            }
+
+
+            .card {
+
+                width: 95%;
+
+                margin: 50px auto !important;
+
+                padding: 25px;
+
+            }
+
+
+        }
+    </style>
+
+
+</head>
+
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo" data-key="logo">
+            خيمة الاجتماع
+        </div>
+
+
+        <select id="languageSelect" onchange="changeLanguage()">
+
+            <option value="ar">🇪🇬 العربية</option>
+
+            <option value="en">🇬🇧 English</option>
+
+        </select>
+
+
+    </header>
+
+
+
+
+
+
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div>
+
+
+            <h1 data-key="mainTitle">
+                خيمة الاجتماع
+            </h1>
+
+
+
+            <p data-key="intro">
+                رحلة داخل المكان المقدس الذي أمر الله موسى ببنائه لكي يسكن وسط شعبه.
+            </p>
+
+
+
+
+            <button onclick="scrollToJourney()" data-key="startBtn">
+
+                ابدأ الرحلة
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+    <!-- MAP -->
+
+    <section class="map-section">
+
+
+        <h2 data-key="mapTitle">
+
+            خريطة خيمة الاجتماع
+
+        </h2>
+
+
+
+        <p data-key="mapText">
+
+            اضغط على أي جزء لاستكشافه
+
+        </p>
+
+
+
+
+
+        <div class="map">
+
+
+            <button onclick="goTo('outer')">
+
+                🏕️
+
+                <br>
+
+                <span data-key="outerTitle">
+                    الفناء الخارجي
+                </span>
+
+
+            </button>
+
+
+
+
+
+            <button onclick="goTo('altar')">
+
+                🔥
+
+                <br>
+
+                <span data-key="altarTitle">
+                    مذبح المحرقة
+                </span>
+
+
+            </button>
+
+
+
+
+
+            <button onclick="goTo('laver')">
+
+                💧
+
+                <br>
+
+                <span data-key="laverTitle">
+                    المرحضة
+                </span>
+
+
+            </button>
+
+
+
+
+
+            <button onclick="goTo('holy')">
+
+                🕯️
+
+                <br>
+
+                <span data-key="holyTitle">
+                    القدس
+                </span>
+
+
+            </button>
+
+
+
+
+
+            <button onclick="goTo('holies')">
+
+                👑
+
+                <br>
+
+                <span data-key="holiesTitle">
+                    قدس الأقداس
+                </span>
+
+
+            </button>
+
+<button onclick="goTo('ark')">
+
+🗃️
+<br>
+
+<span data-key="arkTitle">
+تابوت العهد
+</span>
+
+</button>
+
+
+<button onclick="goTo('showbread')">
+
+🍞
+<br>
+
+<span data-key="showbreadTitle">
+مائدة خبز الوجوه
+</span>
+
+</button>
+
+
+<button onclick="goTo('menorah')">
+
+🕯️
+<br>
+
+<span data-key="menorahTitle">
+المنارة
+</span>
+
+</button>
+
+
+<button onclick="goTo('incense')">
+
+🔥
+<br>
+
+<span data-key="incenseTitle">
+مذبح البخور
+</span>
+
+</button>
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- CONTENT -->
+
+
+    <div class="container" id="journey">
+
+        <div class="timeline">
+
+
+
+
+
+
+
+            <!-- OUTER COURT -->
+
+
+            <div class="card outer hidden" id="outer">
+
+
+                <h2 data-key="outerTitle">
+                    الفناء الخارجي
+                </h2>
+
+
+
+                <p data-key="outerText">
+                    كان أول جزء من خيمة الاجتماع، حيث كان يدخل الشعب لتقديم الذبائح أمام الله.
+                </p>
+
+
+
+
+ <button onclick="playAudio(this,'outer')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+
+
+                <button onclick="showMore(this)" data-key="readMore">
+
+                    اقرأ المزيد ▼
+
+                </button>
+
+
+
+
+
+                <div class="more">
+
+
+                    <div class="info-container">
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="descriptionTitle">
+                                📖 الوصف
+                            </h3>
+
+
+                            <p data-key="outerDescription">
+
+                                كان الفناء الخارجي المنطقة المحيطة بالخيمة، وكان المكان الذي يقترب فيه الشعب لتقديم
+                                الذبائح والعبادة.
+
+                            </p>
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="dimensionsTitle">
+                                📏 المقاسات
+                            </h3>
+
+
+                            <p data-key="outerDimensions">
+
+                                الطول: 100 ذراع تقريبًا.
+                                <br>
+                                العرض: 50 ذراع تقريبًا.
+                                <br>
+                                الارتفاع: 5 أذرع تقريبًا.
+
+                            </p>
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="materialsTitle">
+                                🛠️ المواد المستخدمة
+                            </h3>
+
+
+                            <p data-key="outerMaterials">
+
+                                ستائر من الكتان الأبيض، أعمدة، وقواعد نحاسية.
+
+                            </p>
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="meaningTitle">
+                                ✨ المعنى الروحي
+                            </h3>
+
+
+                            <p data-key="outerMeaning">
+
+                                يرمز إلى بداية الاقتراب من الله والدخول إلى طريق العبادة.
+
+                            </p>
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- ALTAR -->
+
+
+            <div class="card altar hidden" id="altar">
+
+
+                <h2 data-key="altarTitle">
+                    مذبح المحرقة
+                </h2>
+
+
+
+                <p data-key="altarText">
+
+                    كان المذبح الرئيسي للذبائح وكان موجودًا في الفناء الخارجي.
+
+                </p>
+
+
+
+
+<button onclick="playAudio(this,'altar')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+
+                <button onclick="showMore(this)" data-key="readMore">
+
+                    اقرأ المزيد ▼
+
+                </button>
+
+
+
+
+
+
+                <div class="more">
+
+
+                    <div class="info-container">
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="descriptionTitle">
+                                📖 الوصف
+                            </h3>
+
+
+                            <p data-key="altarDescription">
+
+                                كان أول شيء يراه الداخل للخيمة، وكانت تقدم عليه الذبائح.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="dimensionsTitle">
+                                📏 المقاسات
+                            </h3>
+
+
+                            <p data-key="altarDimensions">
+
+                                الطول: 5 أذرع.
+                                <br>
+                                العرض: 5 أذرع.
+                                <br>
+                                الارتفاع: 3 أذرع.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="materialsTitle">
+                                🛠️ المواد المستخدمة
+                            </h3>
+
+
+                            <p data-key="altarMaterials">
+
+                                صُنع من خشب السنط ومغطى بالنحاس.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="meaningTitle">
+                                ✨ المعنى الروحي
+                            </h3>
+
+
+                            <p data-key="altarMeaning">
+
+                                يرمز إلى الذبيحة والفداء والتكفير عن الخطايا.
+
+                            </p>
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+            <!-- LAVER -->
+
+            <div class="card laver hidden" id="laver">
+
+
+                <h2 data-key="laverTitle">
+                    المرحضة
+                </h2>
+
+
+
+                <p data-key="laverText">
+                    كانت تستخدم لغسل الكهنة قبل أداء خدمتهم.
+                </p>
+
+
+
+
+<button onclick="playAudio(this,'laver')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+
+                <button onclick="showMore(this)" data-key="readMore">
+
+                    اقرأ المزيد ▼
+
+                </button>
+
+
+
+
+
+
+                <div class="more">
+
+
+                    <div class="info-container">
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="descriptionTitle">
+                                📖 الوصف
+                            </h3>
+
+
+                            <p data-key="laverDescription">
+
+                                كانت وعاءً نحاسيًا يستخدمه الكهنة للاغتسال قبل دخولهم للخدمة.
+
+                            </p>
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="dimensionsTitle">
+                                📏 المقاسات
+                            </h3>
+
+
+                            <p data-key="laverDimensions">
+
+                                لم تُذكر أبعاد محددة للمرحضة في الكتاب المقدس.
+
+                            </p>
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="materialsTitle">
+                                🛠️ المواد المستخدمة
+                            </h3>
+
+
+                            <p data-key="laverMaterials">
+
+                                كانت مصنوعة من النحاس.
+
+                            </p>
+
+                        </div>
+
+
+
+
+
+
+                        <div class="info-box">
+
+                            <h3 data-key="meaningTitle">
+                                ✨ المعنى الروحي
+                            </h3>
+
+
+                            <p data-key="laverMeaning">
+
+                                ترمز إلى الطهارة والاستعداد قبل خدمة الله.
+
+                            </p>
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- HOLY PLACE -->
+
+
+            <div class="card holy hidden" id="holy">
+
+
+                <h2 data-key="holyTitle">
+
+                    القدس
+
+                </h2>
+
+
+
+
+                <p data-key="holyText">
+
+                    كان الجزء الداخلي الأول من الخيمة وكان يدخل إليه الكهنة للخدمة.
+
+                </p>
+
+
+
+
+<button onclick="playAudio(this,'holy')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+
+                <button onclick="showMore(this)" data-key="readMore">
+
+                    اقرأ المزيد ▼
+
+                </button>
+
+
+
+
+
+
+                <div class="more">
+
+
+                    <div class="info-container">
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="descriptionTitle">
+                                📖 الوصف
+                            </h3>
+
+
+                            <p data-key="holyDescription">
+
+                                كان الجزء الداخلي الأول من الخيمة، وكان يخدم فيه الكهنة يوميًا.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="dimensionsTitle">
+                                📏 المقاسات
+                            </h3>
+
+
+                            <p data-key="holyDimensions">
+
+                                الطول: 20 ذراع.
+                                <br>
+                                العرض: 10 أذرع.
+                                <br>
+                                الارتفاع: 10 أذرع.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="materialsTitle">
+                                🛠️ المواد المستخدمة
+                            </h3>
+
+
+                            <p data-key="holyMaterials">
+
+                                ألواح من خشب السنط، ذهب، أقمشة كتان، وستائر مطرزة.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="meaningTitle">
+                                ✨ المعنى الروحي
+                            </h3>
+
+
+                            <p data-key="holyMeaning">
+
+                                يرمز إلى حياة الشركة والخدمة أمام الله.
+
+                            </p>
+
+
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- HOLY OF HOLIES -->
+
+
+            <div class="card holies hidden" id="holies">
+
+
+                <h2 data-key="holiesTitle">
+
+                    قدس الأقداس
+
+                </h2>
+
+
+
+
+                <p data-key="holiesText">
+
+                    كان أقدس مكان في الخيمة وكان يحتوي على تابوت العهد.
+
+                </p>
+
+
+
+<button onclick="playAudio(this,'holies')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+
+                <button onclick="showMore(this)" data-key="readMore">
+
+                    اقرأ المزيد ▼
+
+                </button>
+
+
+
+
+
+
+                <div class="more">
+
+
+                    <div class="info-container">
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="descriptionTitle">
+                                📖 الوصف
+                            </h3>
+
+
+                            <p data-key="holiesDescription">
+
+                                كان أقدس جزء في خيمة الاجتماع، وكان يحتوي على تابوت العهد.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="dimensionsTitle">
+                                📏 المقاسات
+                            </h3>
+
+
+                            <p data-key="holiesDimensions">
+
+                                الطول: 10 أذرع.
+                                <br>
+                                العرض: 10 أذرع.
+                                <br>
+                                الارتفاع: 10 أذرع.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="materialsTitle">
+                                🛠️ المواد المستخدمة
+                            </h3>
+
+
+                            <p data-key="holiesMaterials">
+
+                                ذهب، خشب السنط، وأقمشة ثمينة.
+
+                            </p>
+
+
+                        </div>
+
+
+
+
+
+
+
+                        <div class="info-box">
+
+
+                            <h3 data-key="meaningTitle">
+                                ✨ المعنى الروحي
+                            </h3>
+
+
+                            <p data-key="holiesMeaning">
+
+                                يرمز إلى حضور الله، وكان يدخل إليه رئيس الكهنة مرة واحدة في السنة.
+
+                            </p>
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+<!-- ARK OF THE COVENANT -->
+
+<div class="card ark hidden" id="ark">
+
+    <h2 data-key="arkTitle">
+        تابوت العهد
+    </h2>
+
+
+    <p data-key="arkText">
+        كان التابوت أقدس شيء في خيمة الاجتماع وكان رمزًا لحضور الله.
+    </p>
+
+
+
+<button onclick="playAudio(this,'ark')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+
+    <button onclick="showMore(this)" data-key="readMore">
+
+        اقرأ المزيد ▼
+
+    </button>
+
+
+
+    <div class="more">
+
+        <div class="info-container">
+
+
+            <div class="info-box">
+
+                <h3 data-key="descriptionTitle">
+                    📖 الوصف
+                </h3>
+
+                <p data-key="arkDescription">
+                    صندوق مقدس من خشب السنط مغطى بالذهب وكان يحتوي على لوحي الشريعة.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="dimensionsTitle">
+                    📏 المقاسات
+                </h3>
+
+                <p data-key="arkDimensions">
+                    الطول: 2.5 ذراع.<br>
+                    العرض: 1.5 ذراع.<br>
+                    الارتفاع: 1.5 ذراع.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="materialsTitle">
+                    🛠️ المواد المستخدمة
+                </h3>
+
+                <p data-key="arkMaterials">
+                    خشب السنط مغطى بالذهب النقي.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="meaningTitle">
+                    ✨ المعنى الروحي
+                </h3>
+
+                <p data-key="arkMeaning">
+                    يرمز إلى عهد الله وحضوره وسط شعبه.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- TABLE OF SHOWBREAD -->
+
+<div class="card showbread hidden" id="showbread">
+
+    <h2 data-key="showbreadTitle">
+        مائدة خبز الوجوه
+    </h2>
+
+
+    <p data-key="showbreadText">
+        كانت المائدة موجودة في القدس وكان يوضع عليها خبز التقدمة.
+    </p>
+
+
+
+<button onclick="playAudio(this,'showbread')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+    <button onclick="showMore(this)" data-key="readMore">
+
+        اقرأ المزيد ▼
+
+    </button>
+
+
+
+    <div class="more">
+
+        <div class="info-container">
+
+
+            <div class="info-box">
+
+                <h3 data-key="descriptionTitle">
+                    📖 الوصف
+                </h3>
+
+                <p data-key="showbreadDescription">
+                    مائدة من خشب السنط مغطاة بالذهب كان يوضع عليها خبز الوجوه.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="dimensionsTitle">
+                    📏 المقاسات
+                </h3>
+
+                <p data-key="showbreadDimensions">
+                    الطول: 2 ذراع.<br>
+                    العرض: 1 ذراع.<br>
+                    الارتفاع: 1.5 ذراع.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="materialsTitle">
+                    🛠️ المواد المستخدمة
+                </h3>
+
+                <p data-key="showbreadMaterials">
+                    خشب السنط مغطى بالذهب.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="meaningTitle">
+                    ✨ المعنى الروحي
+                </h3>
+
+                <p data-key="showbreadMeaning">
+                    ترمز إلى شركة الله مع شعبه وتقديم الشكر.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- MENORAH -->
+
+<div class="card menorah hidden" id="menorah">
+
+    <h2 data-key="menorahTitle">
+        المنارة
+    </h2>
+
+
+    <p data-key="menorahText">
+        كانت منارة ذهبية تضيء داخل القدس.
+    </p>
+
+
+
+<button onclick="playAudio(this,'menorah')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+
+    <button onclick="showMore(this)" data-key="readMore">
+
+        اقرأ المزيد ▼
+
+    </button>
+
+
+
+    <div class="more">
+
+        <div class="info-container">
+
+
+            <div class="info-box">
+
+                <h3 data-key="descriptionTitle">
+                    📖 الوصف
+                </h3>
+
+                <p data-key="menorahDescription">
+                    منارة من الذهب لها سبعة سرج وكانت تستخدم للإنارة.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="dimensionsTitle">
+                    📏 المقاسات
+                </h3>
+
+                <p data-key="menorahDimensions">
+                    لم تُذكر أبعاد محددة.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="materialsTitle">
+                    🛠️ المواد المستخدمة
+                </h3>
+
+                <p data-key="menorahMaterials">
+                    ذهب نقي.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="meaningTitle">
+                    ✨ المعنى الروحي
+                </h3>
+
+                <p data-key="menorahMeaning">
+                    ترمز إلى نور الله وحضوره.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- ALTAR OF INCENSE -->
+
+<div class="card incense hidden" id="incense">
+
+    <h2 data-key="incenseTitle">
+        مذبح البخور
+    </h2>
+
+
+    <p data-key="incenseText">
+        كان مذبح البخور موجودًا أمام الحجاب في القدس.
+    </p>
+
+
+
+  <button onclick="playAudio(this,'incense')" data-key="listen">
+
+    🔊 استمع
+
+</button>
+
+
+    <button onclick="showMore(this)" data-key="readMore">
+
+        اقرأ المزيد ▼
+
+    </button>
+
+
+
+    <div class="more">
+
+        <div class="info-container">
+
+
+            <div class="info-box">
+
+                <h3 data-key="descriptionTitle">
+                    📖 الوصف
+                </h3>
+
+                <p data-key="incenseDescription">
+                    مذبح صغير مصنوع من خشب السنط ومغطى بالذهب يقدم عليه البخور.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="dimensionsTitle">
+                    📏 المقاسات
+                </h3>
+
+                <p data-key="incenseDimensions">
+                    الطول: 1 ذراع.<br>
+                    العرض: 1 ذراع.<br>
+                    الارتفاع: 2 ذراع.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="materialsTitle">
+                    🛠️ المواد المستخدمة
+                </h3>
+
+                <p data-key="incenseMaterials">
+                    خشب السنط مغطى بالذهب.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <h3 data-key="meaningTitle">
+                    ✨ المعنى الروحي
+                </h3>
+
+                <p data-key="incenseMeaning">
+                    يرمز إلى الصلوات المرفوعة أمام الله.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- MUSIC -->
+
+    <section style="text-align:center;padding:60px;">
+
+
+        <button onclick="toggleMusic()" data-key="musicBtn">
+
+            🎵 تشغيل / إيقاف الموسيقى
+
+        </button>
+
+
+    </section>
+
+
+
+
+
+    <audio id="music" loop>
+
+        <source src="tabernacle.mp3" type="audio/mpeg">
+
+    </audio>
+
+
+
+
+
+
+    <!-- FOOTER -->
+
+
+    <footer style="text-align:center;padding:30px;">
+
+
+        <p data-key="footer">
+
+            خيمة الاجتماع - رحلة داخل المكان المقدس
+
+        </p>
+
+
+    </footer>
+
+
+
+
+
+
+
+
+
+    <script>
+
+
+        let language = "ar";
+
+
+        let currentAudio = null;
+
+
+
+
+
+        // AUDIO SYSTEM
+
+
+function playAudio(button, section) {
+
+
+    if (currentAudio) {
+
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+
+        if(currentAudio.button){
+
+            currentAudio.button.innerHTML =
+            translations[language].listen;
+
+        }
+
+    }
+
+
+
+    if(button.dataset.playing === "true"){
+
+        button.dataset.playing = "false";
+
+        button.innerHTML =
+        translations[language].listen;
+
+        return;
+
+    }
+
+
+
+    currentAudio = new Audio();
+
+
+
+    if(language === "ar"){
+
+        currentAudio.src =
+        "audio/" + section + "-ar.mp3";
+
+    }
+
+    else{
+
+        currentAudio.src =
+        "audio/" + section + "-en.mp3";
+
+    }
+
+
+
+    currentAudio.button = button;
+
+
+
+    button.dataset.playing = "true";
+
+    button.innerHTML =
+    "⏸️ " + translations[language].pause;
+
+
+
+    currentAudio.play();
+
+
+
+    currentAudio.onended = function(){
+
+        button.dataset.playing = "false";
+
+        button.innerHTML =
+        translations[language].listen;
+
+    };
+
+}
+
+
+
+
+
+
+
+
+
+        // MUSIC
+
+
+        let music = document.getElementById("music");
+
+
+
+        function toggleMusic() {
+
+
+            if (music.paused) {
+
+                music.play();
+
+            }
+
+            else {
+
+                music.pause();
+
+            }
+
+
+        }
+
+
+
+
+
+
+
+
+
+        // SHOW / HIDE MORE
+
+
+        function showMore(button) {
+
+
+            let box = button.nextElementSibling;
+
+
+            box.classList.toggle("open");
+
+
+
+            if (box.classList.contains("open")) {
+
+
+                button.innerHTML =
+                    translations[language].hide;
+
+
+            }
+
+            else {
+
+
+                button.innerHTML =
+                    translations[language].readMore;
+
+
+            }
+
+
+        }
+
+
+
+
+
+
+
+
+
+        // SCROLL TO SECTIONS
+
+
+        function scrollToJourney() {
+
+
+            document.getElementById("journey")
+                .scrollIntoView({
+
+                    behavior: "smooth"
+
+                });
+
+
+        }
+
+
+
+
+
+
+
+
+
+        // MAP BUTTONS
+
+
+        function goTo(id) {
+
+
+            document.getElementById(id)
+                .scrollIntoView({
+
+                    behavior: "smooth",
+
+                    block: "center"
+
+                });
+
+
+        }
+
+
+
+
+
+
+
+
+
+        // SCROLL ANIMATION
+
+
+        let observer = new IntersectionObserver((entries) => {
+
+
+            entries.forEach(entry => {
+
+
+                if (entry.isIntersecting) {
+
+
+                    entry.target.classList.add("show");
+
+
+                }
+
+
+            });
+
+
+        });
+
+
+
+
+
+        document.querySelectorAll(".hidden")
+            .forEach(item => {
+
+
+                observer.observe(item);
+
+
+            });
+
+
+
+
+
+
+
+
+
+
+        // TRANSLATIONS
+
+
+        const translations = {
+
+
+            ar: {
+pause: " إيقاف",
+
+                pageTitle: "خيمة الاجتماع",
+
+                logo: "خيمة الاجتماع",
+
+                mainTitle: "خيمة الاجتماع",
+
+                intro:
+                    "رحلة داخل المكان المقدس الذي أمر الله موسى ببنائه لكي يسكن وسط شعبه.",
+
+
+                startBtn: "ابدأ الرحلة",
+
+
+
+                mapTitle: "خريطة خيمة الاجتماع",
+
+                mapText: "اضغط على أي جزء لاستكشافه",
+
+
+
+
+                descriptionTitle: "📖 الوصف",
+
+                dimensionsTitle: "📏 المقاسات",
+
+                materialsTitle: "🛠️ المواد المستخدمة",
+
+                meaningTitle: "✨ المعنى الروحي",
+
+
+
+
+                listen: "🔊 استمع",
+
+                readMore: "اقرأ المزيد ▼",
+
+                hide: "إخفاء ▲",
+
+                musicBtn: "🎵 تشغيل / إيقاف الموسيقى",
+
+                footer: "خيمة الاجتماع - رحلة داخل المكان المقدس",
+
+
+
+
+arkTitle: "تابوت العهد",
+
+arkText:
+"كان التابوت أقدس شيء في خيمة الاجتماع وكان رمزًا لحضور الله.",
+
+arkDescription:
+"صندوق مقدس من خشب السنط مغطى بالذهب وكان يحتوي على لوحي الشريعة.",
+
+arkDimensions:
+"الطول: 2.5 ذراع.<br>العرض: 1.5 ذراع.<br>الارتفاع: 1.5 ذراع.",
+
+arkMaterials:
+"خشب السنط مغطى بالذهب النقي.",
+
+arkMeaning:
+"يرمز إلى عهد الله وحضوره وسط شعبه.",
+
+
+
+showbreadTitle: "مائدة خبز الوجوه",
+
+showbreadText:
+"كانت المائدة موجودة في القدس وكان يوضع عليها خبز التقدمة.",
+
+showbreadDescription:
+"مائدة من خشب السنط مغطاة بالذهب كان يوضع عليها خبز الوجوه.",
+
+showbreadDimensions:
+"الطول: 2 ذراع.<br>العرض: 1 ذراع.<br>الارتفاع: 1.5 ذراع.",
+
+showbreadMaterials:
+"خشب السنط مغطى بالذهب.",
+
+showbreadMeaning:
+"ترمز إلى شركة الله مع شعبه وتقديم الشكر.",
+
+
+
+menorahTitle: "المنارة",
+
+menorahText:
+"كانت منارة ذهبية تضيء داخل القدس.",
+
+menorahDescription:
+"منارة من الذهب لها سبعة سرج وكانت تستخدم للإنارة.",
+
+menorahDimensions:
+"لم تُذكر أبعاد محددة.",
+
+menorahMaterials:
+"ذهب نقي.",
+
+menorahMeaning:
+"ترمز إلى نور الله وحضوره.",
+
+
+
+incenseTitle: "مذبح البخور",
+
+incenseText:
+"كان مذبح البخور موجودًا أمام الحجاب في القدس.",
+
+incenseDescription:
+"مذبح صغير مصنوع من خشب السنط ومغطى بالذهب يقدم عليه البخور.",
+
+incenseDimensions:
+"الطول: 1 ذراع.<br>العرض: 1 ذراع.<br>الارتفاع: 2 ذراع.",
+
+incenseMaterials:
+"خشب السنط مغطى بالذهب.",
+
+incenseMeaning:
+"يرمز إلى صلوات القديسين المرفوعة أمام الله.",
+arkTitle: "تابوت العهد",
+
+arkText:
+"كان التابوت أقدس شيء في خيمة الاجتماع وكان رمزًا لحضور الله.",
+
+arkDescription:
+"صندوق مقدس من خشب السنط مغطى بالذهب وكان يحتوي على لوحي الشريعة.",
+
+arkDimensions:
+"الطول: 2.5 ذراع.<br>العرض: 1.5 ذراع.<br>الارتفاع: 1.5 ذراع.",
+
+arkMaterials:
+"خشب السنط مغطى بالذهب النقي.",
+
+arkMeaning:
+"يرمز إلى عهد الله وحضوره وسط شعبه.",
+
+
+
+showbreadTitle: "مائدة خبز الوجوه",
+
+showbreadText:
+"كانت المائدة موجودة في القدس وكان يوضع عليها خبز التقدمة.",
+
+showbreadDescription:
+"مائدة من خشب السنط مغطاة بالذهب كان يوضع عليها خبز الوجوه.",
+
+showbreadDimensions:
+"الطول: 2 ذراع.<br>العرض: 1 ذراع.<br>الارتفاع: 1.5 ذراع.",
+
+showbreadMaterials:
+"خشب السنط مغطى بالذهب.",
+
+showbreadMeaning:
+"ترمز إلى شركة الله مع شعبه وتقديم الشكر.",
+
+
+
+menorahTitle: "المنارة",
+
+menorahText:
+"كانت منارة ذهبية تضيء داخل القدس.",
+
+menorahDescription:
+"منارة من الذهب لها سبعة سرج وكانت تستخدم للإنارة.",
+
+menorahDimensions:
+"لم تُذكر أبعاد محددة.",
+
+menorahMaterials:
+"ذهب نقي.",
+
+menorahMeaning:
+"ترمز إلى نور الله وحضوره.",
+
+
+
+incenseTitle: "مذبح البخور",
+
+incenseText:
+"كان مذبح البخور موجودًا أمام الحجاب في القدس.",
+
+incenseDescription:
+"مذبح صغير مصنوع من خشب السنط ومغطى بالذهب يقدم عليه البخور.",
+
+incenseDimensions:
+"الطول: 1 ذراع.<br>العرض: 1 ذراع.<br>الارتفاع: 2 ذراع.",
+
+incenseMaterials:
+"خشب السنط مغطى بالذهب.",
+
+incenseMeaning:
+"يرمز إلى صلوات القديسين المرفوعة أمام الله.",
+
+
+                outerTitle: "الفناء الخارجي",
+
+                outerText:
+                    "كان أول جزء من خيمة الاجتماع، حيث كان يدخل الشعب لتقديم الذبائح أمام الله.",
+
+                outerDescription:
+                    "كان الفناء الخارجي المنطقة المحيطة بالخيمة، وكان المكان الذي يقترب فيه الشعب لتقديم الذبائح والعبادة.",
+
+                outerDimensions:
+                    "الطول: 100 ذراع تقريبًا.<br>العرض: 50 ذراع تقريبًا.<br>الارتفاع: 5 أذرع تقريبًا.",
+
+                outerMaterials:
+                    "ستائر من الكتان الأبيض، أعمدة، وقواعد نحاسية.",
+
+                outerMeaning:
+                    "يرمز إلى بداية الاقتراب من الله والدخول إلى طريق العبادة.",
+
+
+
+
+
+
+
+                altarTitle: "مذبح المحرقة",
+
+                altarText:
+                    "كان المذبح الرئيسي للذبائح وكان موجودًا في الفناء الخارجي.",
+
+                altarDescription:
+                    "كان أول شيء يراه الداخل للخيمة، وكانت تقدم عليه الذبائح.",
+
+                altarDimensions:
+                    "الطول: 5 أذرع.<br>العرض: 5 أذرع.<br>الارتفاع: 3 أذرع.",
+
+                altarMaterials:
+                    "صُنع من خشب السنط ومغطى بالنحاس.",
+
+                altarMeaning:
+                    "يرمز إلى الذبيحة والفداء والتكفير عن الخطايا.",
+
+
+
+
+
+
+
+                laverTitle: "المرحضة",
+
+                laverText:
+                    "كانت تستخدم لغسل الكهنة قبل أداء خدمتهم.",
+
+                laverDescription:
+                    "كانت وعاءً نحاسيًا يستخدمه الكهنة للاغتسال قبل دخولهم للخدمة.",
+
+                laverDimensions:
+                    "لم تُذكر أبعاد محددة للمرحضة في الكتاب المقدس.",
+
+                laverMaterials:
+                    "كانت مصنوعة من النحاس.",
+
+                laverMeaning:
+                    "ترمز إلى الطهارة والاستعداد قبل خدمة الله.",
+
+
+
+
+
+
+
+                holyTitle: "القدس",
+
+                holyText:
+                    "كان الجزء الداخلي الأول من الخيمة وكان يدخل إليه الكهنة للخدمة.",
+
+                holyDescription:
+                    "كان الجزء الداخلي الأول من الخيمة، وكان يخدم فيه الكهنة يوميًا.",
+
+                holyDimensions:
+                    "الطول: 20 ذراع.<br>العرض: 10 أذرع.<br>الارتفاع: 10 أذرع.",
+
+                holyMaterials:
+                    "ألواح من خشب السنط، ذهب، أقمشة كتان، وستائر مطرزة.",
+
+                holyMeaning:
+                    "يرمز إلى حياة الشركة والخدمة أمام الله.",
+
+
+
+
+                arkTitle: "تابوت العهد",
+
+                arkText:
+                    "كان أهم شيء داخل قدس الأقداس وكان رمزًا لحضور الله وسط شعبه.",
+
+                arkDescription:
+                    "كان صندوقًا مقدسًا من خشب السنط مغطى بالذهب، وكان يحتوي على لوحي العهد.",
+
+                arkDimensions:
+                    "الطول: 2.5 ذراع.<br>العرض: 1.5 ذراع.<br>الارتفاع: 1.5 ذراع.",
+
+                arkMaterials:
+                    "خشب السنط مغطى بالذهب النقي.",
+
+                arkMeaning:
+                    "يرمز إلى حضور الله وعهده مع شعبه.",
+
+
+
+
+                showbreadTitle: "مائدة خبز الوجوه",
+
+                showbreadText:
+                    "كانت موجودة في القدس وكان يوضع عليها خبز التقدمة أمام الله.",
+
+                showbreadDescription:
+                    "مائدة من خشب السنط مغطاة بالذهب كان يوضع عليها خبز الوجوه.",
+
+                showbreadDimensions:
+                    "الطول: 2 ذراع.<br>العرض: 1 ذراع.<br>الارتفاع: 1.5 ذراع.",
+
+                showbreadMaterials:
+                    "خشب السنط والذهب النقي.",
+
+                showbreadMeaning:
+                    "ترمز إلى شركة الله مع شعبه والخبز الروحي.",
+
+
+
+
+                menorahTitle: "المنارة",
+
+                menorahText:
+                    "كانت موجودة في القدس وكانت تضيء المكان المقدس.",
+
+                menorahDescription:
+                    "منارة ذهبية لها سبعة سرج، كانت توضع في القدس أمام الله.",
+
+                menorahDimensions:
+                    "لم تُذكر أبعاد محددة للمنارة في الكتاب المقدس.",
+
+                menorahMaterials:
+                    "مصنوعة من الذهب النقي.",
+
+                menorahMeaning:
+                    "ترمز إلى نور الله وإرشاده وحضوره.",
+
+
+
+
+                incenseTitle: "مذبح البخور",
+
+                incenseText:
+                    "كان موجودًا أمام الحجاب في القدس وكان يقدم عليه البخور يوميًا.",
+
+                incenseDescription:
+                    "كان مذبحًا صغيرًا مصنوعًا من خشب السنط ومغطى بالذهب، وكان يقدم عليه البخور.",
+
+                incenseDimensions:
+                    "الطول: 1 ذراع.<br>العرض: 1 ذراع.<br>الارتفاع: 2 ذراع.",
+
+                incenseMaterials:
+                    "خشب السنط مغطى بالذهب النقي.",
+
+                incenseMeaning:
+                    "يرمز إلى صلوات القديسين ورفع القلب إلى الله.",
+
+
+                holiesTitle: "قدس الأقداس",
+
+                holiesText:
+                    "كان أقدس مكان في الخيمة وكان يحتوي على تابوت العهد.",
+
+                holiesDescription:
+                    "كان أقدس جزء في خيمة الاجتماع، وكان يحتوي على تابوت العهد.",
+
+                holiesDimensions:
+                    "الطول: 10 أذرع.<br>العرض: 10 أذرع.<br>الارتفاع: 10 أذرع.",
+
+                holiesMaterials:
+                    "ذهب، خشب السنط، وأقمشة ثمينة.",
+
+                holiesMeaning:
+                    "يرمز إلى حضور الله، وكان يدخل إليه رئيس الكهنة مرة واحدة في السنة."
+
+
+            },
+
+
+
+
+
+
+
+
+            en: {
+
+pause: " Pause",
+                pageTitle: "The Tabernacle",
+
+                logo: "The Tabernacle",
+
+                mainTitle: "The Tabernacle",
+
+                intro:
+                    "A journey inside the sacred place built by Moses according to God's command.",
+
+
+                startBtn: "Start Journey",
+
+
+
+                mapTitle: "Tabernacle Map",
+
+                mapText: "Click any part to explore",
+
+
+
+
+                descriptionTitle: "📖 Description",
+
+                dimensionsTitle: "📏 Dimensions",
+
+                materialsTitle: "🛠️ Materials",
+
+                meaningTitle: "✨ Spiritual Meaning",
+
+
+
+
+                listen: "🔊 Listen",
+
+                readMore: "Read More ▼",
+
+                hide: "Hide ▲",
+
+                musicBtn: "🎵 Play / Pause Music",
+
+                footer: "The Tabernacle - A journey inside the sacred place",
+
+
+
+
+
+                arkTitle: "Ark of the Covenant",
+
+                arkText:
+                    "The most important object inside the Holy of Holies and a symbol of God's presence.",
+
+                arkDescription:
+                    "A sacred chest made of acacia wood covered with gold, containing the tablets of the covenant.",
+
+                arkDimensions:
+                    "Length: 2.5 cubits.<br>Width: 1.5 cubits.<br>Height: 1.5 cubits.",
+
+                arkMaterials:
+                    "Acacia wood covered with pure gold.",
+
+                arkMeaning:
+                    "It represents God's presence and His covenant with His people.",
+
+
+
+
+                showbreadTitle: "Table of Showbread",
+
+                showbreadText:
+                    "It was placed in the Holy Place and held the bread of the Presence before God.",
+
+                showbreadDescription:
+                    "A table made of acacia wood covered with gold where the showbread was placed.",
+
+                showbreadDimensions:
+                    "Length: 2 cubits.<br>Width: 1 cubit.<br>Height: 1.5 cubits.",
+
+                showbreadMaterials:
+                    "Acacia wood and pure gold.",
+
+                showbreadMeaning:
+                    "It represents fellowship with God and spiritual bread.",
+
+
+
+
+                menorahTitle: "Menorah",
+
+                menorahText:
+                    "It was placed in the Holy Place and gave light to the sacred area.",
+
+                menorahDescription:
+                    "A golden lampstand with seven lamps placed before God.",
+
+                menorahDimensions:
+                    "No specific dimensions are mentioned in the Bible.",
+
+                menorahMaterials:
+                    "Made of pure gold.",
+
+                menorahMeaning:
+                    "It represents God's light, guidance, and presence.",
+
+
+
+
+                incenseTitle: "Altar of Incense",
+
+                incenseText:
+                    "It was placed before the veil in the Holy Place where incense was offered daily.",
+
+                incenseDescription:
+                    "A small altar made of acacia wood covered with gold where incense was burned.",
+
+                incenseDimensions:
+                    "Length: 1 cubit.<br>Width: 1 cubit.<br>Height: 2 cubits.",
+
+                incenseMaterials:
+                    "Acacia wood covered with pure gold.",
+
+                incenseMeaning:
+                    "It represents the prayers of the saints and lifting the heart to God.",
+
+                outerTitle: "Outer Court",
+
+                outerText:
+                    "The first part of the Tabernacle where people came to offer sacrifices before God.",
+
+                outerDescription:
+                    "The outer court surrounded the Tabernacle and was where people approached to offer sacrifices and worship.",
+
+                outerDimensions:
+                    "Length: about 100 cubits.<br>Width: about 50 cubits.<br>Height: about 5 cubits.",
+
+                outerMaterials:
+                    "White linen curtains, pillars, and bronze bases.",
+
+                outerMeaning:
+                    "It represents the beginning of approaching God and entering worship.",
+
+
+
+
+
+
+
+                altarTitle: "Altar of Burnt Offering",
+
+                altarText:
+                    "The main altar where sacrifices were offered in the outer court.",
+
+                altarDescription:
+                    "It was the first thing seen when entering the Tabernacle, and sacrifices were offered on it.",
+
+                altarDimensions:
+                    "Length: 5 cubits.<br>Width: 5 cubits.<br>Height: 3 cubits.",
+
+                altarMaterials:
+                    "It was made of acacia wood covered with bronze.",
+
+                altarMeaning:
+                    "It represents sacrifice, redemption, and atonement.",
+
+
+
+
+
+
+
+                laverTitle: "Laver",
+
+                laverText:
+                    "It was used by priests for washing before service.",
+
+                laverDescription:
+                    "A bronze basin used by priests for washing before entering service.",
+
+                laverDimensions:
+                    "No specific dimensions are mentioned in the Bible.",
+
+                laverMaterials:
+                    "It was made of bronze.",
+
+                laverMeaning:
+                    "It represents purity and preparation before serving God.",
+
+
+
+
+
+
+
+                holyTitle: "Holy Place",
+
+                holyText:
+                    "The first inner part where priests served.",
+
+                holyDescription:
+                    "The first inner section of the Tabernacle where priests served daily.",
+
+                holyDimensions:
+                    "Length: 20 cubits.<br>Width: 10 cubits.<br>Height: 10 cubits.",
+
+                holyMaterials:
+                    "Acacia wood boards, gold, linen fabrics, and embroidered curtains.",
+
+                holyMeaning:
+                    "It represents fellowship and service before God.",
+
+
+
+
+
+
+
+                holiesTitle: "Holy of Holies",
+
+                holiesText:
+                    "The most sacred place containing the Ark of the Covenant.",
+
+                holiesDescription:
+                    "The most sacred part of the Tabernacle containing the Ark of the Covenant.",
+
+                holiesDimensions:
+                    "Length: 10 cubits.<br>Width: 10 cubits.<br>Height: 10 cubits.",
+
+                holiesMaterials:
+                    "Gold, acacia wood, and precious fabrics.",
+
+                holiesMeaning:
+                    "It represents God's presence, and the high priest entered once a year."
+
+
+            }
+
+        };
+
+
+
+
+
+
+
+
+
+        // CHANGE LANGUAGE
+
+
+        function changeLanguage() {
+
+
+            language =
+                document.getElementById("languageSelect").value;
+
+
+
+            document.documentElement.lang = language;
+
+
+
+            if (language === "en") {
+
+                document.documentElement.dir = "ltr";
+
+            }
+
+            else {
+
+                document.documentElement.dir = "rtl";
+
+            }
+
+
+
+
+
+            document.querySelectorAll("[data-key]")
+                .forEach(element => {
+
+
+                    let key = element.getAttribute("data-key");
+
+
+
+                    if (translations[language][key]) {
+
+
+                        element.innerHTML =
+                            translations[language][key];
+
+
+                    }
+
+
+                });
+
+
+
+        }
+
+
+
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>
